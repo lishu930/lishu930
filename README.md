@@ -36,6 +36,16 @@ Currently seeking opportunities to contribute to scalable web applications and g
 ---
 
 ## 🚀 Projects
+
+### 📌 [EduVault](https://github.com/lishu930/EduVault) – A secure smart learning platform 
+Tech Stack: React.js, Node.js, Express.js, MongoDB  
+- Developed a full-stack MERN application for selling and managing courses  
+- Implemented secure user authentication and authorization  
+- Built instructor dashboard for uploading and managing courses  
+- Integrated student features: browsing, enrolling and learning
+- Designed responsive UI for seamless experience across devices
+
+
 ### 📌 [Campus Connect](ca://s?q=Campus_Connect_project_details) – College Social Media Website  
 Tech Stack: Node.js, Express.js, MongoDB, HTML/CSS, JS  
 - Developed a social media platform for college students  
